@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="p-5 bg-white rounded-3 shadow-sm">
+    <h1 class="mb-3">Bienvenido a PopcornHour</h1>
+    <p class="text-muted">Recomienda, califica y discute sobre películas y series.</p>
+    <a href="/auth/register" class="btn btn-primary me-2">Crear cuenta</a>
+    <a href="/auth/login" class="btn btn-outline-secondary">Iniciar sesión</a>
+  </div>
+  <div class="mt-4">
+    <h4>Estrenos populares</h4>
+    <div class="row g-3">
+      {% for i in range(4) %}
+      <div class="col-12 col-md-3">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <div class="placeholder-glow">
+              <span class="placeholder col-8"></span>
+              <span class="placeholder col-6"></span>
+              <span class="placeholder col-4"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+{% endblock %}

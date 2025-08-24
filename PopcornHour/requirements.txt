@@ -1,0 +1,7 @@
+flask
+flask-login
+flask-wtf
+email-validator
+sqlalchemy
+flask_sqlalchemy
+Werkzeug

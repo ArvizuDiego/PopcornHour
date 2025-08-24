@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="d-flex align-items-center justify-content-between mb-3">
+    <h1>Inicio</h1>
+    <span class="badge bg-success">Sesión activa: {{ current_user.username }}</span>
+  </div>
+  <div class="alert alert-info">Aquí verás recomendaciones personalizadas y actividad reciente.</div>
+  <div class="row g-3">
+    {% for i in range(6) %}
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Película {{ i+1 }}</h5>
+          <p class="card-text text-muted">Pequeña descripción…</p>
+          <a href="#" class="btn btn-sm btn-primary">Ver</a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+{% endblock %}
